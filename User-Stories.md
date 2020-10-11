@@ -160,5 +160,7 @@ Identification | Description
 
 ### Location
 
+Identification | Description
+--------------- | ----------------
 <a name="us09.01.01"> US 09.01.01 | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
 <a name="us09.02.01"> US 09.02.01 | As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
