@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1rUPF58tqVuf9OjRC1GK6zMX2t8E2MD5T/view?usp=sharing)
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/flodiag2.png)
