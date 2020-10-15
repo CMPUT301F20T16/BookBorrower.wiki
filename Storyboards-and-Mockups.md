@@ -103,5 +103,24 @@ After we select which book we are lending/borrowing or after we choose to add a 
 ## * Successful Exchange
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/23.1-Successfull%20exchange.png)
 
-After a successful exchange, we will be brought to this confirmation screen. Form here we can navigate back to other pages.
+After a successful exchange, we will be brought to this confirmation screen. From here we can navigate back to other pages.
 
+## * Requests
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/11.1-requests.png)
+
+After tapping on the first icon on the navigation bar, we will be redirected to this "Requests" screen. Form here we can see the book we have currently requested and their statuses (Pending, Accepted, Declined). We can tap on a pending or accepted book to get more details.
+
+## * Requests/Pending
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/12.1-requests%20pending.png)\
+
+After tapping on a book with the status "Pending" from the "Requests" screen, we will be shown this screen. Here we can see the description of the book, as well as the names and usernames of the people we have requested said book from.
+
+## * Requests/Accepted
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/13.1-requests%20accepted.png)
+
+After tapping on a book with the status "Accepted" from the "Requests screen, we will be shown this screen. Here we can see the description of the book as well as the name and username of the person who accepted our request. Form here we can tap the "See Location" button and see a map of the location the owner selected to meet at.
+
+## * Meetup Location
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/14.1-Meetup%20location.png)
+
+After tapping "See Location" on the Accepted screen from either "My Books" or "Requests", we will be shown this screen. Here we can see the meetup location as decided by the owner of the book.
