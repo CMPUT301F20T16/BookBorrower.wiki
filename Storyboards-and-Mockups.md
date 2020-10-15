@@ -44,9 +44,64 @@ After tapping "Edit" on an available book, we will be redirected to this screen.
 ## * My Books/Borrowed
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/7.1-my%20book%20borrowed.png)
 
-If we tap on a book with the status "Borrowed" from "My Books" we will be taken to this screen. here we can see the details of the book, as well as the name and username of the person to whom we have lended our book.
+If we tap on a book with the status "Borrowed" from "My Books" we will be taken to this screen. here we can see the details of the book, as well as the name and username of the person to whom we have lent our book.
 
 ## * Add a Book
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/10.1-my%20book%20add.png)
 
 After we scan the ISBN of a new book we wish to add, we will be taken to this screen to confirm the description, and optionally add a picture.
+
+## * Navigation Bar
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/4.1-my%20books%20(2).png)
+
+At the bottom of most screens, there will be a Navigation bar which we will use to navigate the app. The 5 buttons will take you to the "Requests", "Search", "Exchange", "My books" and "Profile" screens respectively.
+
+## * My Profile
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/3.1-Profile.png)
+
+When we tap on the last icon on the navigation bar, we will be taken to this "My Profile" screen. here we can see our information, as well as edit some details by tapping on the yellow "pencil" button beside our name.
+
+## * My Profile/Edit
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/17.1-edit%20profile.png)
+
+After tapping on the yellow "pencil" button beside our name, we will be redirected to this "Edit Profile" screen. Here we can change our email and phone number and then save or cancel changes.
+
+## * Search
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/15.1-Search.png)
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/16.1-Search%202.png)
+
+After tapping on the second icon on the navigation bar, we will be redirected to this "Search" screen. Here we can toggle between searching for users or books. When searing for a book, a list of available books will be displayed whose descriptions match the search term. When searching for users, we will be presented with the user whose username matches the search term exactly.
+
+## * Search/Book
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/18.1-Book%20detail.png)
+
+After tapping on an available book from the search page, we will be redirected to its "Detail" screen. Here we can see the full description of the book. We can also see a list of users with their names and usernames from whom we can request (or have requested) to borrow the book.
+
+## * Search/User
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/user%20profile-%20State%201%20(1).png)
+
+After tapping on a user we searched for, we can see that user's contact information.
+
+## * Exchange
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/19.1-Exchange.png)
+
+At a meetup, we will tap on the middle icon on the navigation bar where we will be taken to this screen. Here we will be prompted with 2 options and we will tap on one depending on if we are lending a book, or borrowing a book.
+
+## * Exchange/Borrowing and Lending
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/20.1-Which%20borrowing.png)
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/21.1-Which%20lending.png)
+
+After selecting between "borrowing" and "lending", we will be taken to one of these screens (left screen if borrowing, right screen if lending). 
+As a borrower, we will be shown a list of books we have requested that have been accepted along with the username of its owners, here we must select which book we are borrowing through the current meet up.
+As a lender, we will be shown a list of our books whos requests we have accepted, along with the usernames of the persons who requested them. Here we must select which book we are lending in the current meet up.
+
+## * Scan
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/22.1-Scan.png)
+
+After we select which book we are lending/borrowing or after we choose to add a book from the "My Books" screen, we will be brought to this screen. This is where we will scan the ISBN and retrieve the information of the book. If we are adding a book, after a successful scan we will be redirected to the "Add a book" screen (see above). If we are doing an exchange, after both parties have successfully scanned the correct book, we will be redirected to the "Exchange Success" screen (below).
+
+## * Successful Exchange
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/23.1-Successfull%20exchange.png)
+
+After a successful exchange, we will be brought to this confirmation screen. Form here we can navigate back to other pages.
+
