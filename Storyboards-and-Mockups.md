@@ -1,6 +1,11 @@
 ## * Storyboard
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/flodiag2.png)
 
+## * Navigation Bar
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/4.1-my%20books%20(2).png)
+
+At the bottom of most screens, there will be a Navigation bar which we will use to navigate the app. The 5 buttons will take you to the "Requests", "Search", "Exchange", "My books" and "Profile" screens respectively.
+
 ## * Login
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/1.1-Login.png)
 
@@ -50,11 +55,6 @@ If we tap on a book with the status "Borrowed" from "My Books" we will be taken 
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/10.1-my%20book%20add.png)
 
 After we scan the ISBN of a new book we wish to add, we will be taken to this screen to confirm the description, and optionally add a picture.
-
-## * Navigation Bar
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/4.1-my%20books%20(2).png)
-
-At the bottom of most screens, there will be a Navigation bar which we will use to navigate the app. The 5 buttons will take you to the "Requests", "Search", "Exchange", "My books" and "Profile" screens respectively.
 
 ## * My Profile
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/3.1-Profile.png)
