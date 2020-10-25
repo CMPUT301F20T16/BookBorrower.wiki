@@ -2,4 +2,4 @@
 ## Week 1:
 **vanmaren:** Finish story board mockup
 
-**evan:** Complete general MainActivity (taskbar)
+**evfloriz:** Complete general MainActivity (taskbar)
