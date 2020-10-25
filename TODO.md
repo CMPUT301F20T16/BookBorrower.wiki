@@ -7,3 +7,5 @@
 **wx5** complete book and some relevant classes (several user stories)
 
 **ljzhang123** complete scanning activity (several user stories)
+
+**kishan1/kishan151999** complete user and edit user activity (several user stories)
