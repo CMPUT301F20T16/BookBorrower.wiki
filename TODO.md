@@ -1,5 +1,5 @@
 # Weekly Todo List
 ## Week 1:
-**vanmaren:** Finish story board mockup
+**vanmaren:** Finish database mockup [US 01.01.01](User-Stories#us01.01.01)
 
 **evfloriz:** Complete general MainActivity (taskbar)
