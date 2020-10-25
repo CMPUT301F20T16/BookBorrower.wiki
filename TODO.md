@@ -2,4 +2,4 @@
 ## Week 1:
 **vanmaren:** Finish database mockup [US 01.01.01](User-Stories#us01.01.01)
 
-**evfloriz:** Complete general MainActivity (taskbar)
+**evfloriz:** Complete general MainActivity taskbar (several User Stories)
