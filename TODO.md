@@ -9,3 +9,5 @@
 **ljzhang123** complete scanning activity (several user stories)
 
 **kishan1/kishan151999** complete user and edit user activity (several user stories)
+
+**jatandip:** Finish UI for "Login" and "Create account screen" and prepare their .java files (several user stories)
