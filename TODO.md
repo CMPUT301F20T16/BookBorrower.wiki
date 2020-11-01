@@ -14,4 +14,4 @@
 **jatandip:** Finish UI for "Login" and "Create account screen" and prepare their .java files (several user stories)
 
 ### DONE:
-**jatandip:** Implemented UI for "Login" and "Create Account". Connected Firebase to project. App now opens to Login page. Login Authentication works.
+**jatandip:** Implemented UI for "Login" and "Create Account". Connected Firebase to project. App now opens to Login page. Login Authentication works. Removed title bar from activities.
