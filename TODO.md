@@ -15,3 +15,5 @@
 
 ### DONE:
 **jatandip:** Implemented UI for "Login" and "Create Account". Connected Firebase to project. App now opens to Login page. Login Authentication works. Removed title bar from activities.
+
+**vanmaren:** Finished setting up the Firestore database
