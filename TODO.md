@@ -17,3 +17,10 @@
 **jatandip:** Implemented UI for "Login" and "Create Account". Connected Firebase to project. App now opens to Login page. Login Authentication works. Removed title bar from activities.
 
 **vanmaren:** Finished setting up the Firestore database
+
+## Week 2:
+### TODO:
+**jatandip:** Create Exchange View UI. Have Exchange view functioning.
+
+### DONE:
+**jatandip:** Created Exchange View UI.
