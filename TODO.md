@@ -9,7 +9,7 @@
 
 **ljzhang123** complete scanning activity (several user stories)
 
-**kishan1/kishan151999** complete user and edit user activity (several user stories)
+**kishan1/kishan151999** complete user, profile, and edit profile activity (several user stories) Work on MyBookListFragment
 
 **jatandip:** Finish UI for "Login" and "Create account screen" and prepare their .java files (several user stories)
 
@@ -17,6 +17,8 @@
 **jatandip:** Implemented UI for "Login" and "Create Account". Connected Firebase to project. App now opens to Login page. Login Authentication works. Removed title bar from activities.
 
 **vanmaren:** Finished setting up the Firestore database
+
+**kishan1/kishan151999** Finished User, Profile, EditProfile, and MyBookListFragment, all of them works. Finished UI for all 4 activities. 
 
 ## Week 2:
 ### TODO:
