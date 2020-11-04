@@ -25,4 +25,4 @@
 **jatandip:** Create Exchange View UI. Have Exchange view functioning. Create a Borrow and Lending task Ui and functionality.
 
 ### DONE:
-**jatandip:** Created Exchange View UI.
+**jatandip:** Created Exchange View UI. Exchange View is functioning. Finished Borrow and lending task UI and functionality.
