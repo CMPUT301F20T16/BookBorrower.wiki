@@ -20,11 +20,15 @@
 
 **kishan1/kishan151999** Finished User, Profile, EditProfile, and MyBookListFragment, all of them works. Finished UI for all 4 activities. 
 
+**evfloriz** Implemented MainActivity with navigation bar to switch fragments.
+
 ## Week 2:
 ### TODO:
 **jatandip:** Create Exchange View UI. Have Exchange view functioning. Create a Borrow and Lending task Ui and functionality.
 
 **vanmaren:** Create Search functionality, allowing users to search for other users or books.
+
+**evfloriz** Create MyRequestList.
 
 ### DONE:
 **jatandip:** Created Exchange View UI. Exchange View is functioning. Finished Borrow and lending task UI and functionality.
