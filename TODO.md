@@ -24,7 +24,9 @@
 ### TODO:
 **jatandip:** Create Exchange View UI. Have Exchange view functioning. Create a Borrow and Lending task Ui and functionality.
 
-**vanmaren** Create Search functionality, allowing users to search for other users or books.
+**vanmaren:** Create Search functionality, allowing users to search for other users or books.
 
 ### DONE:
 **jatandip:** Created Exchange View UI. Exchange View is functioning. Finished Borrow and lending task UI and functionality.
+
+**vanmaren:** Created user and and book search functionality.
