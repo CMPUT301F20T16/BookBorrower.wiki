@@ -11,7 +11,7 @@
 
 **kishan1/kishan151999** complete user, profile, and edit profile activity (several user stories) Work on MyBookListFragment
 
-**jatandip:** Finish UI for "Login" and "Create account screen" and prepare their .java files (User-Stories#us02.01.01)
+**jatandip:** Finish UI for "Login" and "Create account screen" and prepare their .java files [US 02.01.01](User-Stories#us02.01.01)
 
 ### DONE:
 **jatandip:** Implemented UI for "Login" and "Create Account". Connected Firebase to project. App now opens to Login page. Login Authentication works. Removed title bar from activities.
