@@ -16,13 +16,15 @@
 ### DONE:
 **jatandip:** Implemented UI for "Login" and "Create Account". Connected Firebase to project. App now opens to Login page. Login Authentication works. Removed title bar from activities.
 
-**vanmaren:** Finished setting up the Firestore database
+**vanmaren:** Finished setting up the Firestore database and setting Firestore security rules
 
 **kishan1/kishan151999** Finished User, Profile, EditProfile, and MyBookListFragment, all of them works. Finished UI for all 4 activities. 
 
 ## Week 2:
 ### TODO:
 **jatandip:** Create Exchange View UI. Have Exchange view functioning. Create a Borrow and Lending task Ui and functionality.
+
+**vanmaren** Create Search functionality, allowing users to search for other users or books.
 
 ### DONE:
 **jatandip:** Created Exchange View UI. Exchange View is functioning. Finished Borrow and lending task UI and functionality.
