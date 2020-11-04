@@ -22,7 +22,7 @@
 
 ## Week 2:
 ### TODO:
-**jatandip:** Create Exchange View UI. Have Exchange view functioning.
+**jatandip:** Create Exchange View UI. Have Exchange view functioning. Create a Borrow and Lending task Ui and functionality.
 
 ### DONE:
 **jatandip:** Created Exchange View UI.
