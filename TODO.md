@@ -33,4 +33,4 @@
 ### DONE:
 **jatandip:** Created Exchange View UI. Exchange View is functioning. Finished Borrow and lending task UI and functionality.
 
-**vanmaren:** Created user and and book search functionality.
+**vanmaren:** Created user and and book search functionality. Also created ability for user to click on a book, see the available owners and request the book.
