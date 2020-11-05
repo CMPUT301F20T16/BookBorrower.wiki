@@ -30,7 +30,11 @@
 
 **evfloriz** Create MyRequestList.
 
+**kishan1/kishan151999** Work on my book list fragment, also work on editing and deleting a book functionality. 
+
 ### DONE:
 **jatandip:** Created Exchange View UI. Exchange View is functioning. Finished Borrow and lending task UI and functionality.
 
 **vanmaren:** Created user and and book search functionality. Also created ability for user to click on a book, see the available owners and request the book.
+
+**kishan1/kishan151999** Finished MyBookList activity, editing and deleting a book. Made sure UI was completed. 
