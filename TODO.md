@@ -45,7 +45,7 @@
 
 **vanmaren:** Created user and and book search functionality. Also created ability for user to click on a book, see the available owners and request the book.
 
-**kishan1/kishan151999** Finished MyBookList activity, editing and deleting a book. Made sure UI was completed. 
+**kishan1/kishan151999** Finished MyBookList activity, editing and deleting a book. Made sure UI was completed. Updated UML diagram. 
 
 **evfloriz** Finished MyRequestList and notifications.
 
