@@ -24,7 +24,7 @@
 
 ## Week 2:
 ### TODO:
-**jatandip:** Create Exchange View UI. Have Exchange view functioning. Create a Borrow and Lending task Ui and functionality.
+**jatandip:** Create Exchange View UI. Have Exchange view functioning. Create a Borrow and Lending task Ui and functionality. Update Storyboard. Update Screen mockups. Write tests for my classes.
 
 **vanmaren:** Create Search functionality, allowing users to search for other users or books.
 
@@ -33,7 +33,7 @@
 **kishan1/kishan151999** Work on my book list fragment, also work on editing and deleting a book functionality. 
 
 ### DONE:
-**jatandip:** Created Exchange View UI. Exchange View is functioning. Finished Borrow and lending task UI and functionality.
+**jatandip:** Created Exchange View UI. Exchange View is functioning. Finished Borrow and lending task UI and functionality. Updated Storyboard. Updated Screen mockups.
 
 **vanmaren:** Created user and and book search functionality. Also created ability for user to click on a book, see the available owners and request the book.
 
