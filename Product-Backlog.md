@@ -64,7 +64,7 @@ User Story: | [US 02.01.01](User-Stories#us02.01.01)
 Rationale: | So the user can have a unique profile with their contact information so that they can have their own collection of books and requests
 Story Point Size: | 3
 Risk Level: | High
-Completed: | No
+Completed: | Almost
 
 
 User Story: | [US 02.02.01](User-Stories#us02.02.01)
