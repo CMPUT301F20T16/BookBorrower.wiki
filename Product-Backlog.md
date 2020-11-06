@@ -14,7 +14,7 @@ User Story: | [US 01.02.01](User-Stories#us01.02.01)
 Rationale: | So the user can quickly scan a book and get the description without having to go through the list and selecting a book, and then getting the description.
 Story Point Size: | 2
 Risk Level: | Low
-Completed: | No
+Completed: | Almost
 
 
 User Story: | [US 01.03.01](User-Stories#us01.03.01)
