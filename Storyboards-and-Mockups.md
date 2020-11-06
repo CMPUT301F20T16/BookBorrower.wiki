@@ -1,8 +1,4 @@
-## * Storyboard
-# * Initial Storyboard
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/flodiag2.png)
-
-# * Storyboard (update 5/11/2020)
+## * Storyboard (update 5/11/2020)
 The screens with the yellow borders are the updated/new screens
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/flodiagv2.png)
 
@@ -12,13 +8,11 @@ The screens with the yellow borders are the updated/new screens
 At the bottom of most screens, there will be a Navigation bar which we will use to navigate the app. The 5 buttons will take you to the "Requests", "Search", "Exchange", "My books" and "Profile" screens respectively.
 
 ## * Login
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/1.1-Login.png)
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203455.jpg) (update 5/11/2020)
 
 On this screen, we can enter our credentials and log in, or we can tap the "new to Vivlio?" text and be redirected to create a new account.
 
 ## * Create Account
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/2.1-%20Create%20account.png)
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203515.jpg) (update 5/11/2020)
 
 On this screen, we will be prompted to enter information (First and last name, username, password, email, phone number) to create our account.
@@ -90,16 +84,13 @@ After tapping on an available book from the search page, we will be redirected t
 After tapping on a user we searched for, we can see that user's contact information.
 
 ## * Exchange
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/19.1-Exchange.png)
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203538.jpg) (update 5/11/2020)
 
 At a meetup, we will tap on the middle icon on the navigation bar where we will be taken to this screen. Here we will be prompted with 2 options and we will tap on one depending on if we are lending a book, or borrowing a book.
 
 ## * Exchange/Borrowing and Lending
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/20.1-Which%20borrowing.png)
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203543.jpg) (update 5/11/2020)
 
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/21.1-Which%20lending.png)
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203547.jpg) (update 5/11/2020)
 
 After selecting between "borrowing" and "lending", we will be taken to one of these screens (left screen if borrowing, right screen if lending). 
@@ -107,14 +98,11 @@ As a borrower, we will be shown a list of books we have requested that have been
 As a lender, we will be shown a list of our books whos requests we have accepted, along with the usernames of the persons who requested them. Here we must select which book we are lending in the current meet up.
 
 ## * Scan
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/22.1-Scan.png)
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203609.jpg) (update 5/11/2020)
 
 After we select which book we are lending/borrowing or after we choose to add a book from the "My Books" screen, we will be brought to this screen. This is where we will scan the ISBN and retrieve the information of the book. If we are adding a book, after a successful scan we will be redirected to the "Add a book" screen (see above). If we are doing an exchange, after both parties have successfully scanned the correct book, we will be redirected to the "Exchange Success" screen (below).
 
 ## * Successful Exchange
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/23.1-Successfull%20exchange.png)
-
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203630.jpg)
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203701.jpg)
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203847.jpg) (update 5/11/2020)
@@ -129,7 +117,7 @@ After a successful exchange, we will be brought to this confirmation screen. Fro
 After tapping on the first icon on the navigation bar, we will be redirected to this "Requests" screen. Form here we can see the book we have currently requested and their statuses (Pending, Accepted, Declined). We can tap on a pending or accepted book to get more details.
 
 ## * Requests/Pending
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/12.1-requests%20pending.png)\
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/12.1-requests%20pending.png)
 
 After tapping on a book with the status "Pending" from the "Requests" screen, we will be shown this screen. Here we can see the description of the book, as well as the names and usernames of the people we have requested said book from.
 
