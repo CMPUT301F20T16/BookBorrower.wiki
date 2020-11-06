@@ -24,6 +24,8 @@
 
 **wx5** finished book, finished half of addbook (messing around with camera and firebase)
 
+**ljzhang123** Completed scanning activity.
+
 ## Week 2:
 ### TODO:
 **jatandip:** Create Exchange View UI. Have Exchange view functioning. Create a Borrow and Lending task Ui and functionality. Update Storyboard. Update Screen mockups. Write tests for my classes.
@@ -36,6 +38,8 @@
 
 **wx5** finish addbook, work on location
 
+**ljzhang123** Implement a fetcher to request book details with ISBN, details include title and author.
+
 ### DONE:
 **jatandip:** Created Exchange View UI. Exchange View is functioning. Finished Borrow and lending task UI and functionality. Updated Storyboard. Updated Screen mockups.
 
@@ -46,3 +50,5 @@
 **evfloriz** Finished MyRequestList and notifications.
 
 **wx5** addbook completed (missing implementing autofill isbn with scan button), location completed
+
+**ljzhang123** Implemented request functionality and JSON parsing.
