@@ -7,24 +7,30 @@ User Story: | [US 01.01.01](User-Stories#us01.01.01)
 Rationale: | Without users being able to add books the list of books would be empty and nobody could use the app as intended
 Story Point Size: | 1
 Risk Level: | Low
+Completed: Yes
 
 User Story: | [US 01.02.01](User-Stories#us01.02.01)
 ------------- | ------------
 Rationale: | So the user can quickly scan a book and get the description without having to go through the list and selecting a book, and then getting the description.
 Story Point Size: | 2
 Risk Level: | Low
+Completed: No
+
 
 User Story: | [US 01.03.01](User-Stories#us01.03.01)
 ------------- | ------------
 Rationale: | Users should be able to see the status of the book so they can see what options they have with a book.
 Story Point Size: | 1
 Risk Level: | Medium
+Completed: Yes
+
 
 User Story: | [US 01.04.01](User-Stories#us01.04.01)
 ------------- | ------------
 Rationale: | Users should be able to see all their books and what is currently happening with their books.
 Story Point Size: | 1
 Risk Level: | High
+
 
 User Story: | [US 01.05.01](User-Stories#us01.05.01)
 ------------- | ------------
