@@ -155,7 +155,7 @@ Completed: | No
 
 User Story: | [US 05.03.01](User-Stories#us05.03.01)
 ------------- | ------------
-Rationale: | So that I know there is a request in waiting without opening the app.
+Rationale: | So that I know there is a request in waiting.
 Story Point Size: | 1
 Risk Level: | Medium
 Completed: | Yes
