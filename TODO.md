@@ -22,6 +22,8 @@
 
 **evfloriz** Implemented MainActivity with navigation bar to switch fragments.
 
+**wx5** finished book, finished half of addbook (messing around with camera and firebase)
+
 ## Week 2:
 ### TODO:
 **jatandip:** Create Exchange View UI. Have Exchange view functioning. Create a Borrow and Lending task Ui and functionality. Update Storyboard. Update Screen mockups. Write tests for my classes.
@@ -32,6 +34,8 @@
 
 **kishan1/kishan151999** Work on my book list fragment, also work on editing and deleting a book functionality. 
 
+**wx5** finish addbook, work on location
+
 ### DONE:
 **jatandip:** Created Exchange View UI. Exchange View is functioning. Finished Borrow and lending task UI and functionality. Updated Storyboard. Updated Screen mockups.
 
@@ -40,3 +44,5 @@
 **kishan1/kishan151999** Finished MyBookList activity, editing and deleting a book. Made sure UI was completed. 
 
 **evfloriz** Finished MyRequestList and notifications.
+
+**wx5** addbook completed (missing implementing autofill isbn with scan button), location completed
