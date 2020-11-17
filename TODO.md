@@ -52,3 +52,7 @@
 **wx5** addbook completed (missing implementing autofill isbn with scan button), location completed
 
 **ljzhang123** Implemented request functionality and JSON parsing.
+
+## Week 4:
+### TODO:
+**jatandip:** Create Return UI and implement functionality. Create validation for create account and login. create proper new users after "create account" in data base.
