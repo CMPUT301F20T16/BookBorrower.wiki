@@ -58,3 +58,5 @@
 **jatandip:** Create Return UI and implement functionality. Create validation for create account and login. create proper new users after "create account" in data base.
 
 **evfloriz** Request Details page, UI for Request List and debugging.
+
+**vanmaren** Optimize and Refactor Search and Request code, as well as UI changes
