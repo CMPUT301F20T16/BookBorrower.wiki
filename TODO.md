@@ -60,3 +60,5 @@
 **evfloriz** Request Details page, UI for Request List and debugging.
 
 **vanmaren** Optimize and Refactor Search and Request code, as well as UI changes
+
+**wx5** adding scan button with autofill isbn, fix path issue, set default picture, work on UI/tests
