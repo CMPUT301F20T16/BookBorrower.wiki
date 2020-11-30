@@ -66,6 +66,14 @@
 ### DONE:
 **wx5** added scan button, filled in texts and locks, bugs fixed, UI, javadocs, tests
 
+**vanmaren** UI Changes made, Bug Fixes
+
 ## Week 5:
 ### TODO:
 **kishan**
+
+**vanmaren** Polish UI, Fix bugs and add SearchUserDetail Page to see contact info of a searched user
+
+### DONE:
+
+**vanmaren** Finsished UI changes, added SearchUserDetail and SearchUserCustomList, and helped to update UML.
