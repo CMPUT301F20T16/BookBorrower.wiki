@@ -69,6 +69,8 @@
 
 
 ### DONE:
+**jatandip:** Created Return UI and implement functionality. Created validation for create account and login. create proper new users after "create account" in data base.
+
 **wx5** added scan button, filled in texts and locks, bugs fixed, UI, javadocs, tests
 
 **vanmaren** UI Changes made, Bug Fixes
@@ -83,6 +85,8 @@
 ### TODO:
 **kishan1** allow users to set and see a location. Implement the option to see an attached photo. Update the UI and fix bugs. Update tests and javadocs. 
 
+** jatandip:**Create demo video. Update java docs. Update tests. Update storyboard and mockups.
+
 **vanmaren** Polish UI, Fix bugs and add SearchUserDetail Page to see contact info of a searched user
 
 **wx5** fix minor issues, work with ui on other devices, add image to mybookavailable
@@ -92,6 +96,8 @@
 **ljzhang123** Debug various activities, expand JSON parser functionality, implement tests for controller classes.
 
 ### DONE:
+** jatandip:**Created demo video. Updated java docs. Updated tests. Updated storyboard and mockups.
+
 **kishan1** finished implmenting location and photo option. Fixed bugs, updated UI. Updated tests and javadocs. 
 
 **vanmaren** Finsished UI changes, added SearchUserDetail and SearchUserCustomList, and helped to update UML.
