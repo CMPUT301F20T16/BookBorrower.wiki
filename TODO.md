@@ -78,7 +78,7 @@
 
 **wx5** fix minor issues, work with ui on other devices, add image to mybookavailable
 
-**evfloriz** Overhaul UI on RequestList related layouts, work on overall UI, fix bugs
+**evfloriz** Overhaul UI on RequestList related layouts, work on overall UI, fix bugs.
 
 ### DONE:
 
@@ -86,5 +86,5 @@
 
 **wx5** fixed minor issues, optimized ui, added upload image option to mybookavailable
 
-**evfloriz** UI changes, bug fixes
+**evfloriz** UI changes, bug fixes, reorganized UML diagram
 
