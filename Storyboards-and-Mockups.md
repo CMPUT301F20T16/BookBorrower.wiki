@@ -86,7 +86,7 @@ After tapping on a user we searched for, we can see that user's contact informat
 
 At a meetup, we will tap on the middle icon on the navigation bar where we will be taken to this screen. Here we will be prompted with 2 options and we will tap on one depending on if we are lending a book, or borrowing a book.
 
-## * Exchange/Borrowing and Lending
+## * Exchange/Borrowing, Lending, Returning, Recieving
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203543.jpg)
 
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203547.jpg)
@@ -95,14 +95,16 @@ At a meetup, we will tap on the middle icon on the navigation bar where we will 
 
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/activity_returntask.PNG)
 
-After selecting between "borrowing" and "lending", we will be taken to one of these screens (left screen if borrowing, right screen if lending). 
+After selecting between "borrowing", "lending", "returning" and "receiving", we will be taken to one of these screens.
 As a borrower, we will be shown a list of books we have requested that have been accepted along with the username of its owners, here we must select which book we are borrowing through the current meet up.
 As a lender, we will be shown a list of our books whos requests we have accepted, along with the usernames of the persons who requested them. Here we must select which book we are lending in the current meet up.
+As a returner, we will be shown a list of our books that we have borrowed, along with the usernames of the persons who own them. Here we must select which book we are returning in the current meet up.
+As a receiver, we will be shown a list of our books that we have lent, along with the usernames of the persons who borrowed them. Here we must select which book we are recieving in the current meet up.
 
 ## * Scan
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203609.jpg)
 
-After we select which book we are lending/borrowing or after we choose to add a book from the "My Books" screen, we will be brought to this screen. This is where we will scan the ISBN and retrieve the information of the book. If we are adding a book, after a successful scan we will be redirected to the "Add a book" screen (see above). If we are doing an exchange, after both parties have successfully scanned the correct book, we will be redirected to the "Exchange Success" screen (below).
+After we select which book we are lending/borrowing/returning/receiving or after we choose to add a book from the "My Books" screen, we will be brought to this screen. This is where we will scan the ISBN and retrieve the information of the book. If we are adding a book, after a successful scan we will be redirected to the "Add a book" screen (see above). If we are doing an exchange, after both parties have successfully scanned the correct book, we will be redirected to the "Exchange Success" screen (below).
 
 ## * Successful Exchange
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203630.jpg)
