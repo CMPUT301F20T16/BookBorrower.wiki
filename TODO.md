@@ -63,6 +63,9 @@
 
 **wx5** adding scan button with autofill isbn, fix path issue, set default picture, work on UI/tests
 
+**kishan1** refactor the code to make it more object oriented.  
+
+
 ### DONE:
 **wx5** added scan button, filled in texts and locks, bugs fixed, UI, javadocs, tests
 
@@ -70,9 +73,10 @@
 
 **evfloriz** Request Details page and some UI changes
 
+**kishan1** refactored the code to make it more object oriented. 
 ## Week 5:
 ### TODO:
-**kishan**
+**kishan1** allow users to set and see a location. Implement the option to see an attached photo. Update the UI and fix bugs. Update tests and javadocs. 
 
 **vanmaren** Polish UI, Fix bugs and add SearchUserDetail Page to see contact info of a searched user
 
@@ -81,6 +85,7 @@
 **evfloriz** Overhaul UI on RequestList related layouts, work on overall UI, fix bugs.
 
 ### DONE:
+**kishan1** finished implmenting location and photo option. Fixed bugs, updated UI. Updated tests and javadocs. 
 
 **vanmaren** Finsished UI changes, added SearchUserDetail and SearchUserCustomList, and helped to update UML.
 
