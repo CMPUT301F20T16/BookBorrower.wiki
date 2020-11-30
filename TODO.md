@@ -65,6 +65,8 @@
 
 **kishan1** refactor the code to make it more object oriented.  
 
+**ljzhang123** Fix various bugs in JSON parser and integrate scanner with activities that needs it.
+
 
 ### DONE:
 **wx5** added scan button, filled in texts and locks, bugs fixed, UI, javadocs, tests
@@ -74,6 +76,9 @@
 **evfloriz** Request Details page and some UI changes
 
 **kishan1** refactored the code to make it more object oriented. 
+
+**ljzhang123** JSON parser should now return info correctly, first iteration of integration is done.
+
 ## Week 5:
 ### TODO:
 **kishan1** allow users to set and see a location. Implement the option to see an attached photo. Update the UI and fix bugs. Update tests and javadocs. 
@@ -84,6 +89,8 @@
 
 **evfloriz** Overhaul UI on RequestList related layouts, work on overall UI, fix bugs.
 
+**ljzhang123** Debug various activities, expand JSON parser functionality, implement tests for controller classes.
+
 ### DONE:
 **kishan1** finished implmenting location and photo option. Fixed bugs, updated UI. Updated tests and javadocs. 
 
@@ -93,3 +100,4 @@
 
 **evfloriz** Made UI changes, fixed bugs, reorganized UML diagram, fixed up some intent tests
 
+**ljzhang123** Fixed a number of major bugs, tests completed and JSON parser should expect multiple books under one ISBN.
