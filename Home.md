@@ -7,7 +7,7 @@ Team 16 group members are:
 | Jatandip Singh | jatandip |
 | Tim Van Maren | vanmaren |
 | Kishan Patel | kishan1 |
-| Evan Florizo | eflorizo |
+| Evan Florizone | eflorizo |
 | Lan Zhang | ljzhang |
 | William Xu | wx5 |
 
