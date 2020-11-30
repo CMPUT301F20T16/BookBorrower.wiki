@@ -74,6 +74,11 @@
 
 **vanmaren** Polish UI, Fix bugs and add SearchUserDetail Page to see contact info of a searched user
 
+**wx5** fix minor issues, work with ui on other devices, add image to mybookavailable
+
 ### DONE:
 
 **vanmaren** Finsished UI changes, added SearchUserDetail and SearchUserCustomList, and helped to update UML.
+
+**wx5** fixed minor issues, optimized ui, added upload image option to mybookavailable
+
