@@ -63,6 +63,8 @@
 
 **wx5** adding scan button with autofill isbn, fix path issue, set default picture, work on UI/tests
 
+###DONE:
+**wx5** added scan button, filled in texts and locks, bugs fixed, UI, javadocs, tests
 ## Week 5:
 ### TODO:
 **kishan**
