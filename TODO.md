@@ -87,7 +87,7 @@
 ### TODO:
 **kishan1** allow users to set and see a location. Implement the option to see an attached photo. Update the UI and fix bugs. Update tests and javadocs. 
 
-** jatandip:** Create demo video. Update java docs. Update tests. Update storyboard and mockups.
+**jatandip** Create demo video. Update java docs. Update tests. Update storyboard and mockups.
 
 **vanmaren** Polish UI, Fix bugs and add SearchUserDetail Page to see contact info of a searched user
 
@@ -98,7 +98,7 @@
 **ljzhang123** Debug various activities, expand JSON parser functionality, implement tests for controller classes.
 
 ### DONE:
-** jatandip:** Created demo video. Updated java docs. Updated tests. Updated storyboard and mockups.
+**jatandip** Created demo video. Updated java docs. Updated tests. Updated storyboard and mockups.
 
 **kishan1** finished implmenting location and photo option. Fixed bugs, updated UI. Updated tests and javadocs. 
 
