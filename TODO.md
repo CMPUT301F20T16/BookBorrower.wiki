@@ -68,6 +68,8 @@
 
 **vanmaren** UI Changes made, Bug Fixes
 
+**evfloriz** Request Details page and some UI changes
+
 ## Week 5:
 ### TODO:
 **kishan**
@@ -76,9 +78,13 @@
 
 **wx5** fix minor issues, work with ui on other devices, add image to mybookavailable
 
+**evfloriz** Overhaul UI on RequestList related layouts, work on overall UI, fix bugs
+
 ### DONE:
 
 **vanmaren** Finsished UI changes, added SearchUserDetail and SearchUserCustomList, and helped to update UML.
 
 **wx5** fixed minor issues, optimized ui, added upload image option to mybookavailable
+
+**evfloriz** UI changes, bug fixes
 
