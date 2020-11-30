@@ -86,5 +86,5 @@
 
 **wx5** fixed minor issues, optimized ui, added upload image option to mybookavailable
 
-**evfloriz** UI changes, bug fixes, reorganized UML diagram
+**evfloriz** Made UI changes, fixed bugs, reorganized UML diagram
 
