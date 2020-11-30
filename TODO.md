@@ -53,6 +53,8 @@
 
 **ljzhang123** Implemented request functionality and JSON parsing.
 
+## Week 3: Reading Week
+
 ## Week 4:
 ### TODO:
 **jatandip:** Create Return UI and implement functionality. Create validation for create account and login. create proper new users after "create account" in data base.
