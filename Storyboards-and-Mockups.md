@@ -1,4 +1,4 @@
-## * Storyboard (update 5/11/2020)
+## * Storyboard
 ![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/new%20board.png)
 
 ## * Navigation Bar
@@ -7,12 +7,12 @@
 At the bottom of most screens, there will be a Navigation bar which we will use to navigate the app. The 5 buttons will take you to the "Requests", "Search", "Exchange", "My books" and "Profile" screens respectively.
 
 ## * Login
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203455.jpg) (update 5/11/2020)
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203455.jpg)
 
 On this screen, we can enter our credentials and log in, or we can tap the "new to Vivlio?" text and be redirected to create a new account.
 
 ## * Create Account
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203515.jpg) (update 5/11/2020)
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203515.jpg)
 
 On this screen, we will be prompted to enter information (First and last name, username, password, email, phone number) to create our account.
 
@@ -100,7 +100,7 @@ As a borrower, we will be shown a list of books we have requested that have been
 As a lender, we will be shown a list of our books whos requests we have accepted, along with the usernames of the persons who requested them. Here we must select which book we are lending in the current meet up.
 
 ## * Scan
-![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203609.jpg) (update 5/11/2020)
+![](https://github.com/CMPUT301F20T16/BookBorrower/blob/main/doc/storyboardMocks/Screenshot_20201105-203609.jpg)
 
 After we select which book we are lending/borrowing or after we choose to add a book from the "My Books" screen, we will be brought to this screen. This is where we will scan the ISBN and retrieve the information of the book. If we are adding a book, after a successful scan we will be redirected to the "Add a book" screen (see above). If we are doing an exchange, after both parties have successfully scanned the correct book, we will be redirected to the "Exchange Success" screen (below).
 
